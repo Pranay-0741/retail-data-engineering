@@ -1,0 +1,57 @@
+outlet_id,outlet_name,country,region,timezone,source_path,collection_interval_hours,collection_time_local,operating_days,activation_date,is_active
+IND001,India Outlet 001,India,Asia Pacific,Asia/Kolkata,data/sources/IND001,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+JPN001,Japan Outlet 001,Japan,Asia Pacific,Asia/Tokyo,data/sources/JPN001,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+SGP001,Singapore Outlet 001,Singapore,Asia Pacific,Asia/Singapore,data/sources/SGP001,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+AUS001,Australia Outlet 001,Australia,Asia Pacific,Australia/Sydney,data/sources/AUS001,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+GBR001,United Kingdom Outlet 001,United Kingdom,Europe,Europe/London,data/sources/GBR001,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+DEU001,Germany Outlet 001,Germany,Europe,Europe/Berlin,data/sources/DEU001,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+FRA001,France Outlet 001,France,Europe,Europe/Paris,data/sources/FRA001,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+USA001,United States Outlet 001,United States,North America,America/New_York,data/sources/USA001,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+CAN001,Canada Outlet 001,Canada,North America,America/Toronto,data/sources/CAN001,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+MEX001,Mexico Outlet 001,Mexico,North America,America/Mexico_City,data/sources/MEX001,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+ARE001,United Arab Emirates Outlet 001,United Arab Emirates,Middle East & Africa,Asia/Dubai,data/sources/ARE001,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+SAU001,Saudi Arabia Outlet 001,Saudi Arabia,Middle East & Africa,Asia/Riyadh,data/sources/SAU001,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+ZAF001,South Africa Outlet 001,South Africa,Middle East & Africa,Africa/Johannesburg,data/sources/ZAF001,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+BRA001,Brazil Outlet 001,Brazil,South America,America/Sao_Paulo,data/sources/BRA001,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+IND002,India Outlet 002,India,Asia Pacific,Asia/Kolkata,data/sources/IND002,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+JPN002,Japan Outlet 002,Japan,Asia Pacific,Asia/Tokyo,data/sources/JPN002,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+SGP002,Singapore Outlet 002,Singapore,Asia Pacific,Asia/Singapore,data/sources/SGP002,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+AUS002,Australia Outlet 002,Australia,Asia Pacific,Australia/Sydney,data/sources/AUS002,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+GBR002,United Kingdom Outlet 002,United Kingdom,Europe,Europe/London,data/sources/GBR002,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+DEU002,Germany Outlet 002,Germany,Europe,Europe/Berlin,data/sources/DEU002,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+FRA002,France Outlet 002,France,Europe,Europe/Paris,data/sources/FRA002,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+USA002,United States Outlet 002,United States,North America,America/New_York,data/sources/USA002,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+CAN002,Canada Outlet 002,Canada,North America,America/Toronto,data/sources/CAN002,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+MEX002,Mexico Outlet 002,Mexico,North America,America/Mexico_City,data/sources/MEX002,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+ARE002,United Arab Emirates Outlet 002,United Arab Emirates,Middle East & Africa,Asia/Dubai,data/sources/ARE002,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+SAU002,Saudi Arabia Outlet 002,Saudi Arabia,Middle East & Africa,Asia/Riyadh,data/sources/SAU002,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+ZAF002,South Africa Outlet 002,South Africa,Middle East & Africa,Africa/Johannesburg,data/sources/ZAF002,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+BRA002,Brazil Outlet 002,Brazil,South America,America/Sao_Paulo,data/sources/BRA002,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+IND003,India Outlet 003,India,Asia Pacific,Asia/Kolkata,data/sources/IND003,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+JPN003,Japan Outlet 003,Japan,Asia Pacific,Asia/Tokyo,data/sources/JPN003,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+SGP003,Singapore Outlet 003,Singapore,Asia Pacific,Asia/Singapore,data/sources/SGP003,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+AUS003,Australia Outlet 003,Australia,Asia Pacific,Australia/Sydney,data/sources/AUS003,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+GBR003,United Kingdom Outlet 003,United Kingdom,Europe,Europe/London,data/sources/GBR003,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+DEU003,Germany Outlet 003,Germany,Europe,Europe/Berlin,data/sources/DEU003,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+FRA003,France Outlet 003,France,Europe,Europe/Paris,data/sources/FRA003,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+USA003,United States Outlet 003,United States,North America,America/New_York,data/sources/USA003,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+CAN003,Canada Outlet 003,Canada,North America,America/Toronto,data/sources/CAN003,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+MEX003,Mexico Outlet 003,Mexico,North America,America/Mexico_City,data/sources/MEX003,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+ARE003,United Arab Emirates Outlet 003,United Arab Emirates,Middle East & Africa,Asia/Dubai,data/sources/ARE003,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+SAU003,Saudi Arabia Outlet 003,Saudi Arabia,Middle East & Africa,Asia/Riyadh,data/sources/SAU003,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+ZAF003,South Africa Outlet 003,South Africa,Middle East & Africa,Africa/Johannesburg,data/sources/ZAF003,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+BRA003,Brazil Outlet 003,Brazil,South America,America/Sao_Paulo,data/sources/BRA003,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+IND004,India Outlet 004,India,Asia Pacific,Asia/Kolkata,data/sources/IND004,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+JPN004,Japan Outlet 004,Japan,Asia Pacific,Asia/Tokyo,data/sources/JPN004,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+SGP004,Singapore Outlet 004,Singapore,Asia Pacific,Asia/Singapore,data/sources/SGP004,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+AUS004,Australia Outlet 004,Australia,Asia Pacific,Australia/Sydney,data/sources/AUS004,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+GBR004,United Kingdom Outlet 004,United Kingdom,Europe,Europe/London,data/sources/GBR004,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+DEU004,Germany Outlet 004,Germany,Europe,Europe/Berlin,data/sources/DEU004,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+FRA004,France Outlet 004,France,Europe,Europe/Paris,data/sources/FRA004,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+USA004,United States Outlet 004,United States,North America,America/New_York,data/sources/USA004,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+CAN004,Canada Outlet 004,Canada,North America,America/Toronto,data/sources/CAN004,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+MEX004,Mexico Outlet 004,Mexico,North America,America/Mexico_City,data/sources/MEX004,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+ARE004,United Arab Emirates Outlet 004,United Arab Emirates,Middle East & Africa,Asia/Dubai,data/sources/ARE004,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+SAU004,Saudi Arabia Outlet 004,Saudi Arabia,Middle East & Africa,Asia/Riyadh,data/sources/SAU004,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+ZAF004,South Africa Outlet 004,South Africa,Middle East & Africa,Africa/Johannesburg,data/sources/ZAF004,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1
+BRA004,Brazil Outlet 004,Brazil,South America,America/Sao_Paulo,data/sources/BRA004,24,02:00:00,"1,2,3,4,5,6,7",2025-01-01,1

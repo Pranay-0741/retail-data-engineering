@@ -1,0 +1,3 @@
+outlet_id,business_date,registered_customers,active_customers,registered_products,sales_transactions,invoices_generated,refund_transactions,online_orders,online_cancellations
+IND005,2027-01-07,25050,15060,3525,1520,1490,32,385,20
+IND005,2027-01-08,25060,15070,3530,1580,1550,34,390,21

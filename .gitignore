@@ -1,0 +1,37 @@
+# Virtual environment
+.venv/
+venv/
+
+# Credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Runtime logs
+logs/
+*.log
+
+# Redundant generated scale dataset
+data/scale_test/
+
+# Database backups
+backups/
+*.sql.gz
+*before_scaling.sql
+*.bak
+
+# Temporary files
+*.tmp
+~$*
+Thumbs.db
+.DS_Store
+
+# Archives
+*.zip
+*.rar
