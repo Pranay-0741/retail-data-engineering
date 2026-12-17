@@ -29,6 +29,7 @@ See [deployment guide](docs/deployment_guide.md) for the exact SQL execution ord
 - [Maintenance SOP](docs/maintenance_sop.md)
 - [Mandatory test results](docs/test_results.md)
 - [Scalability results](docs/scalability_results.md)
+- [Mandatory Demonstration Scenarios Report](docs/Mandatory_Demonstration_Scenarios_Report.pdf)
 
 ## Scope and limitations
 
